@@ -372,7 +372,7 @@ The project computes disorder before sorting and includes an adaptive selector.
 In the **current implementation**, the final choice is mainly driven by **input size**:
 
 ```text
-size <= 3      -> bad_sort
+size <= 3      -> small size and low disorder 
 size <= 5      -> simple
 size <= 1100   -> medium
 else           -> complex
@@ -428,7 +428,6 @@ push_swap/
 ├── medium_algo_helper.c
 ├── complex_algo.c
 ├── low_disorder_algo.c
-├── adaptive_algo.c
 ├── benchmark.c
 └── libft/
 ```
